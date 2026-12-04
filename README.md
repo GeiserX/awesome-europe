@@ -2,6 +2,7 @@
   <img src="docs/images/banner.svg" alt="Awesome Europe">
   <br><br>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat.svg" alt="Awesome"></a>
+  <a href="https://owndata.club/projects/awesome-lists/"><img src="https://owndata.club/assets/badge/member.svg" alt="Member of OwnDataClub"></a>
   <br><br>
   <p>A curated list of open source software built for Europe: its institutions, regulations, standards and cross-border infrastructure.</p>
 </div>
