@@ -124,9 +124,9 @@ Single-country software has its own lists. The [Country-Specific Awesome Lists](
 - To add a project yourself, read [Contributing](contributing.md).
 - The list holds public information about public repositories and collects nothing about its readers.
 
-## Support this project
+## Useful tools & discounts
 
-Awesome Europe is free and maintained by one developer. Ways to back the project — including hosting offers, CashPilot and direct sponsorship — are on [Support this project](support.md).
+Looking for a European VPS or a managed platform to self-host the tools on this list? See [Tools & Discounts](tools.md).
 
 ## License
 
