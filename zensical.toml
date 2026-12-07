@@ -21,6 +21,7 @@ nav = [
   { Home = "index.md" },
   { "The list" = "list.md" },
   { Contributing = "contributing.md" },
+  { "Support this project" = "support.md" },
 ]
 
 [project.validation]

@@ -124,6 +124,10 @@ Single-country software has its own lists. The [Country-Specific Awesome Lists](
 - To add a project yourself, read [Contributing](contributing.md).
 - The list holds public information about public repositories and collects nothing about its readers.
 
+## Support this project
+
+Awesome Europe is free and maintained by one developer. Ways to back the project — including hosting offers, CashPilot and direct sponsorship — are on [Support this project](support.md).
+
 ## License
 
 The list is released under [CC0-1.0](https://github.com/GeiserX/awesome-europe/blob/main/LICENSE). Each listed project keeps its own license, shown on its license badge.
