@@ -2,16 +2,16 @@
 
 Awesome Europe is free and open source, curated and maintained by one developer. These are the ways to help it, from the ones that cost you nothing to direct support.
 
-## Hosting
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-**Disclosure.** The links in this table are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+## Hosting
 
 | Provider | Good for | What you get |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Docker-ready Linux VPS to self-host European open-source tools | up to 20% off your first plan of 12 months or more (code `ZETQINFOOMAB`) |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | running managed services with no server to look after | $20 of credit once you upgrade to a paid plan |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Docker-ready Linux VPS to self-host European open-source tools | up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`) |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | running managed services with no server to look after | $20 credit when you upgrade to a paid plan |
 
-See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+See all offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
 ## CashPilot
 
@@ -21,5 +21,4 @@ See all affiliate offers and ways to support GeiserX on [geiserx.github.io/refer
 
 - A star on [GitHub](https://github.com/GeiserX/awesome-europe) helps other people find the list.
 - [GitHub Sponsors](https://github.com/sponsors/geiserx)
-- [Patreon](https://www.patreon.com/geiser)
 - [Buy Me a Coffee](https://www.buymeacoffee.com/geiser)
