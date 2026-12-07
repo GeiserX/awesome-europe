@@ -15,7 +15,7 @@ See all offers and ways to support GeiserX on [geiserx.github.io/referrals](http
 
 ## CashPilot
 
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have and shows what each one earns. Earnings depend on your country, your ISP and your hardware, and for many setups they are small. Its sign-up links are referral links, so using CashPilot also supports these projects.
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have and shows what each one earns. Earnings depend on your country, your ISP and your hardware. Its sign-up links are referral links, so using CashPilot also supports these projects.
 
 ## Direct support
 
