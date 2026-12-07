@@ -8,8 +8,8 @@ Awesome Europe is free and open source, curated and maintained by one developer.
 
 | Provider | Good for | What you get |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Docker-ready Linux VPS to self-host European open-source tools | 20% off your first plan (code `ZETQINFOOMAB`) |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | running managed services with no server to look after | $20 starter credit |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Docker-ready Linux VPS to self-host European open-source tools | up to 20% off your first plan of 12 months or more (code `ZETQINFOOMAB`) |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | running managed services with no server to look after | $20 of credit once you upgrade to a paid plan |
 
 See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
