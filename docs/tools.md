@@ -6,9 +6,10 @@ Tools and discounts that pair well with the projects on Awesome Europe, from a E
 
 | Tool | How it helps | Discount / code |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Docker-ready Linux VPS to self-host the European open-source tools on this list | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Docker-ready Linux VPS to self-host the European open-source tools on this list | **Up to 20% off** your first 12+ month plan for new customers (code `ZETQINFOOMAB`) |
 | [Webdock](https://webdock.io/?via=d447af) | A European Linux VPS for Docker stacks, for data that should stay in the EU | — |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | Run a listed service as a managed container, with no server to look after | **$20 credit** when you upgrade to a paid plan |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | Run a listed service as a managed container, with no server to look after | **$20 credit** for eligible new users who sign up via the link and upgrade to a paid plan |
+| [Cloudways](https://www.cloudways.com/en/?id=2241032) | Managed cloud hosting on DigitalOcean, Vultr, AWS or Google Cloud for WordPress, PHP and Laravel projects on this list | — |
 
 ## Companion projects
 
