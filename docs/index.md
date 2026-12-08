@@ -124,6 +124,10 @@ Single-country software has its own lists. The [Country-Specific Awesome Lists](
 - To add a project yourself, read [Contributing](contributing.md).
 - The list holds public information about public repositories and collects nothing about its readers.
 
+## Useful tools & discounts
+
+Looking for a European VPS or a managed platform to self-host the tools on this list? See [Tools & Discounts](tools.md).
+
 ## License
 
 The list is released under [CC0-1.0](https://github.com/GeiserX/awesome-europe/blob/main/LICENSE). Each listed project keeps its own license, shown on its license badge.
