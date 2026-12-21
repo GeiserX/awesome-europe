@@ -17,7 +17,7 @@ See `AGENTS.md` (if present) for detailed criteria, edge cases, and prohibited t
 
 ## Reviewing PRs
 
-1. Check the **minimum to get in**: 5 stars and 3 months of history, and not a dump. If it falls short, close it without further review (see `CLAUDE.md`). Software from official bodies is exempt.
+1. For new entries, check the **minimum to get in** as of the day the PR opens. A project needs 5 stars, 3 months of history and a commit on the default branch in the last 12 months. Official bodies are exempt only from the stars and 3 months of history. Reject dumps. If the project falls short, close the PR without further review (see `CLAUDE.md`).
 2. Verify the project **specifically supports Europe** (not simply that the author is European).
 3. Check the PR includes the **URL of the European service or institution** the project supports.
 4. Check format: simple entry, alphabetical order, description starting with uppercase and ending with a period.
@@ -34,7 +34,7 @@ See `AGENTS.md` (if present) for detailed criteria, edge cases, and prohibited t
 
 ## Adding entries as maintainer
 
-1. Add the simple entry in the correct section, in alphabetical order.
+1. Apply the same minimum as for a new entry in a PR, counting back 12 months from the day you add it. Add the simple entry in the correct section, in alphabetical order.
 2. Run the badge pipeline (if the repo has the scripts):
    ```bash
    bash scripts/gather-metadata.sh
@@ -63,14 +63,19 @@ Entries are never simply deleted from the README. They are moved to `DELETED.md`
 | Author confirmed abandonment and it no longer works | Abandoned |
 | Does not meet inclusion criteria | Removed for not being Europe-specific |
 | Superseded by another project | Replaced (link successor) |
-| Broken, old and unverifiable without a reputation, or serving a retired system | Removed in review (say why and how it was checked) |
+| Broken, inactive for 12 months with no applicable exception, or serving a retired system | Removed in review (say why and how it was checked) |
 
 If the repo doesn't have a `DELETED.md` yet, create it with the sections above the first time a project is removed.
 
 ## Periodic maintenance
 
 - **Weekly:** a check shared by every list goes through all the README links each Monday from Spain (many official sites do not answer GitHub's runners) and keeps one open "Dead links" issue with the ones that still fail on a second pass five minutes later. Fix those links. A dead link alone does not show that the project is broken. If a link cannot be fixed, review its entry against "Staying in" in `CLAUDE.md`. If it must go, it joins a removal proposal, which Sergio approves before it moves to `DELETED.md`. The issue closes itself on the next clean run.
-- **Quarterly:** Review the entries with more than 3 years without commits on the default branch against "Staying in" in `CLAUDE.md`: archived, broken or retired-system entries go, and so do entries superseded by a maintained entry; the rest stay if they have a reputation, or if they have none but are shown to work (by running them, by checking them against the service they consume, or by checking their data against the official source). Get the proposed removals approved before touching `DELETED.md`. Refresh badges (`gather-metadata.sh` + `transform-readme.py`). Check for recently archived repos:
+- **Quarterly:** List archived entries and those with no commit on the default branch in the last 12 months. Apply "Staying in" in `CLAUDE.md`. Remove archived, read-only, missing, broken or superseded entries and those serving retired systems. Keep other inactive entries only in these two cases.
+  - An official body publishes the software and it still serves a live system.
+  - The project is widely used (roughly 100 or more stars, or real downloads or dependents on its package registry), you have verified that it works today and no maintained entry in the list does the same job.
+
+  Explain each exception in the PR. When in doubt, remove the entry. Get Sergio's approval before touching `DELETED.md`. Refresh badges (`gather-metadata.sh` + `transform-readme.py`). Check for recently archived repos.
+
   ```bash
   grep -oE 'https://github\.com/[^/)]+/[^/)]+' README.md | sort -u | while read url; do
     repo="${url#https://github.com/}"
@@ -78,7 +83,7 @@ If the repo doesn't have a `DELETED.md` yet, create it with the sections above t
     [ "$archived" = "true" ] && echo "ARCHIVED: $repo"
   done
   ```
-  Add the archived repos to the same proposal; they move to `DELETED.md` once it is approved. A newer entry found broken, serving a retired system or superseded by a maintained entry joins a proposal as soon as it is found: the 3-year filter only sets when age gets reviewed.
+  Add the archived repos to the same proposal; they move to `DELETED.md` once it is approved. A newer entry found broken, serving a retired system or superseded by a maintained entry joins a proposal as soon as it is found.
 
 ## Tools
 

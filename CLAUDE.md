@@ -72,9 +72,9 @@ A curated list of open source software that provides **support specifically for 
 **Same quality bar as [awesome-spain](https://github.com/GeiserX/awesome-spain):**
 
 - **No archived repos**: if a listed repo turns out to be archived, propose removing it; it moves to `DELETED.md` once Sergio approves (see "Staying in").
-- **Nothing old left unchecked**: an old entry without a reputation stays only if it is shown to work and no maintained entry in the list does the same job (see "Staying in").
-- **No broken repos**: if the repo README says "deprecated", "broken", "no longer maintained", "use X instead", or similar — do not include. If it is already listed, decide with "Staying in": "use X instead" with X maintained in the list counts as superseded, and "no longer maintained" alone is not a reason to remove a reputable entry that still works.
-- **Minimum stars**: 5 stars and 3 months of history to get in (see "Minimum to get in").
+- **Nothing old left unchecked**. If there is no commit on the default branch in the last 12 months, propose removal unless one of the two exceptions in "Staying in" applies.
+- **No broken repos**: if the repo README says "deprecated", "broken", "no longer maintained", "use X instead", or similar — do not include. If it is already listed, decide with "Staying in": "use X instead" with X maintained in the list counts as superseded, and "no longer maintained" alone does not show that the project is broken.
+- **Minimum to get in**. A project needs 5 stars, 3 months of history and a commit on the default branch in the last 12 months. Official bodies are exempt only from the star and age minimums.
 - **Verify every repo** before adding: check `archived`, `stargazers_count` and `created_at` via `gh api repos/owner/name`, and the date of the last commit on the default branch (not `pushed_at`).
 
 ## Entry format
@@ -99,13 +99,16 @@ Each entry includes (in this order):
 
 ## Minimum to get in: direct rejection
 
-The list collects software with a track record. A PR that proposes a repository with no stars and no history is closed without further review. It is rejected if, on the day the PR opens, the repository meets **any** of these:
+The list collects software with a track record. Close a PR proposing a new entry without further review if **any** of the following applies on the day it opens.
 
 - It has **fewer than 5 stars**.
 - It is **less than 3 months old**. Count from the first commit; if the author moved it from another repository, count from the original.
+- It has **no commit on the default branch in the last 12 months**.
 - It is **a dump**: one or two commits on the same day, or a copy of another site's data without the code that builds it.
 
-The only exception is software published by an official body (an EU institution, a national or regional government, a public agency): it gets in even when new.
+Software published by an official body (an EU institution, a national or regional government, a public agency) is exempt only from the 5 stars and 3 months of history. It still needs a commit on the default branch in the last 12 months.
+
+For activity, check the default branch history for a commit dated between 12 months before the PR opened and the opening time, inclusive. Use the committer date. If the tip falls outside that window, check earlier commits before rejecting the submission. For a direct addition, count back from the time of addition.
 
 ```bash
 gh api repos/<owner>/<repo> --jq '{stars: .stargazers_count, created: .created_at}'
@@ -132,6 +135,10 @@ Reply when closing, in a few lines and without asking for a star:
 
 > Thanks for the proposal. I'm closing it because the repository doesn't meet the list's minimum yet: 5 stars and 3 months of history. It falls short on <stars, history or both>: today it has <N> stars and its first commit is from <date>. Once it meets the minimum, send it again and I'll take a look.
 
+If there was no activity in the last 12 months when the PR opened, give the most recent commit date as of that day.
+
+> Thanks for the proposal. I'm closing it because when you opened the PR on <date>, there had been no commit on the default branch in the last 12 months. The most recent one at that point was on <date>. If the project now meets the minimum, send it again and I'll take a look.
+
 If the reason is that it copies another site's data without the code that builds it, say so instead:
 
 > Thanks for the proposal. I'm closing it because the repository is a copy of data published elsewhere, without the code that builds it, and the list does not take copies of data without that code. If you publish that code, send it again and I'll take a look.
@@ -153,23 +160,19 @@ If it passes the minimum, check:
 
 ## Staying in: what stays and what goes
 
-What works and has no maintained replacement in the list stays. Reputation decides who has to prove what. Nothing is removed without Sergio's approval.
+Staying in requires a commit on the default branch in the last 12 months, with the two exceptions below. Nothing is removed without Sergio's approval.
 
-- **Archived or read-only**: always removed.
+- **Archived, read-only or missing**: always removed.
 - **Broken**: removed, whatever its age. Show the failure: run the project, show that the service it consumes no longer answers as it expects or, for a dataset, check its data against the official source and point to where they differ.
-- **Superseded**: if another maintained entry in the list does the same job, the old one is removed even if it has a reputation. It moves to `DELETED.md` with a link to its successor.
+- **Superseded**: if another maintained entry in the list does the same job, the old one is removed. It moves to `DELETED.md` with a link to its successor.
 - **Serves a retired system**: removed even if official.
-- **Old**: more than 3 years without commits on the default branch (not `pushed_at`, which bot branches refresh). If none of the cases above applies:
-  - **with a reputation**, it stays until someone shows it is broken;
-  - **without a reputation**, it stays only if it is shown to work today, by running it, checking it against the service it consumes or, for a dataset, checking its data against the official source. If that cannot be shown, it is removed.
+- **No commit on the default branch in the last 12 months**. Remove the entry. Check the last commit date on that branch because bot branches can refresh `pushed_at`. The only two exceptions apply when none of the removal rules above applies.
+  - An **official body** publishes the software and it still serves a live system.
+  - The project is **widely used** (roughly 100 or more stars, or real downloads or dependents on its package registry), you have verified that it works today and no maintained entry in the list does the same job. Run it or check the service or data it uses.
 
-Reputation is one of these three:
+Look for a maintained successor before removing an inactive entry. If it meets the minimum to get in, replace the entry and link to its successor in `DELETED.md`. Explain each exception in the PR. When in doubt, remove the entry.
 
-- an official body publishes it;
-- a known organisation publishes it;
-- it has visible real use: stars, forks, or downloads or dependents in its package registry (PyPI, npm, Packagist, RubyGems, CRAN, NuGet, crates.io, Maven Central). There is no fixed number: judge each case.
-
-The review is quarterly. List the archived entries and the entries with more than 3 years without commits, and check each against these criteria; show Sergio the proposed table before moving anything to `DELETED.md`. A newer entry found broken, serving a retired system or superseded by a maintained entry joins a proposal as soon as it is found. The 3-year filter only sets when age gets reviewed.
+The review is quarterly. List archived entries and those with no commit on the default branch in the last 12 months. Check each against these criteria and show Sergio the proposed table before moving anything to `DELETED.md`. Propose removing broken or superseded entries and those serving retired systems as soon as you find them.
 
 ## Pull requests and contributions
 
