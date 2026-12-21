@@ -9,9 +9,16 @@ Thanks for your interest in contributing. This list grows thanks to the communit
 - Make sure the project is **open source** with a public repository.
 - The project must be **fully usable for free**. Open-source components that act as the free tier of a commercial API or hosted service selling the same capability (open-core funnels) are not accepted, even under a permissive license. Vendor-backed libraries are welcome when the vendor's business is elsewhere and the library is a complete give-away.
 - The project must provide **support specifically for Europe**: EU institutions, regulations, standards or cross-border infrastructure. The EU-27 and the EEA are in scope; Switzerland and the UK only when the software targets them alongside the EU. Single-country software belongs in a country list.
-- The repository must have **at least 5 stars and 3 months of history**. PRs proposing a repository below that minimum are closed without review; propose it again once it gets there. Dumps do not get in either: one or two commits on the same day, or a copy of another site's data without the code that builds it. Software from official bodies is exempt.
+- The repository must have **at least 5 stars and 3 months of history**. Only software from official bodies is exempt from these two requirements.
+- Every submission needs **a commit on the default branch in the last 12 months**. We close PRs that fall short without further review. You can submit the project again once it meets the minimum.
+- We don't accept projects with only one or two commits on the same day or copies of another site's data without the code that builds it.
 - The project must **work today** and not be archived. If it consumes a European service or API, it must still work against it; if it consumes none (a validator, a parser, a dataset), its logic or data must still be correct.
-- **What gets removed**: anything archived; anything that no longer works, whatever its age; anything a maintained entry in the list already replaces, even if it has a reputation (it moves to `DELETED.md` with a link to its successor); anything that serves a retired system, even if official; and anything with more than 3 years without commits on its default branch and no reputation (an official body or known organisation behind it, or visible real use), unless it is shown to still work (by running it, by checking it against the service it consumes, or by checking its data against the official source).
+- **What gets removed**. We remove archived or missing repositories, projects that no longer work and those that serve retired systems, even if official. If a maintained entry in the list does the same job, the old entry moves to `DELETED.md` with a link to its successor.
+- We remove projects with no commit on the default branch in the last 12 months. Only projects already on the list can qualify for either of the following exceptions.
+  - An official body publishes the software and it still serves a live system.
+  - The project is widely used (roughly 100 or more stars, or real downloads or dependents on its package registry), we have verified that it works today and no maintained entry in the list does the same job.
+
+  When in doubt, we remove the entry.
 - Each entry must follow the format: `- [Name](URL) - Brief description starting with a capital letter and ending with a period.`
 - Add the entry in **alphabetical order** within the corresponding category.
 - Check for **duplicates** and typos.
