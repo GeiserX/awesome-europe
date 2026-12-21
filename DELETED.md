@@ -120,6 +120,7 @@ Repos that were removed from the list because they were archived, deprecated, or
 ## Other
 
 - [python-sepadd](https://github.com/raphaelm/python-sepadd) - Python library for generating SEPA Direct Debit XML files. Duplicate: the repository was renamed to python-sepaxml, which stays in the list.
+- [sovity EDC Extensions](https://github.com/sovity/edc-extensions) - Extended Eclipse Dataspace Connector components for the sovity Community Edition. Duplicate: the repository was renamed to sovity/edc-ce, which stays in the list as sovity EDC CE.
 
 ## Missing or renamed repos
 
