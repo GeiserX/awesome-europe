@@ -135,9 +135,9 @@ Reply when closing, in a few lines and without asking for a star:
 
 > Thanks for the proposal. I'm closing it because the repository doesn't meet the list's minimum yet: 5 stars and 3 months of history. It falls short on <stars, history or both>: today it has <N> stars and its first commit is from <date>. Once it meets the minimum, send it again and I'll take a look.
 
-If there has been no activity in the last 12 months, give the last commit date.
+If there was no activity in the last 12 months when the PR opened, give the most recent commit date as of that day.
 
-> Thanks for the proposal. I'm closing it because there has been no commit on the default branch in the last 12 months. The last one was on <date>. Once work resumes, send it again and I'll take a look.
+> Thanks for the proposal. I'm closing it because when you opened the PR on <date>, there had been no commit on the default branch in the last 12 months. The most recent one at that point was on <date>. If the project now meets the minimum, send it again and I'll take a look.
 
 If the reason is that it copies another site's data without the code that builds it, say so instead:
 
