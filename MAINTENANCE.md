@@ -17,7 +17,7 @@ See `AGENTS.md` (if present) for detailed criteria, edge cases, and prohibited t
 
 ## Reviewing PRs
 
-1. Check the **minimum to get in**. A project needs 5 stars, 3 months of history and a commit on the default branch in the last 12 months. Official bodies are exempt only from the stars and 3 months of history. Reject dumps. If the project falls short, close the PR without further review (see `CLAUDE.md`).
+1. For new entries, check the **minimum to get in** as of the day the PR opens. A project needs 5 stars, 3 months of history and a commit on the default branch in the last 12 months. Official bodies are exempt only from the stars and 3 months of history. Reject dumps. If the project falls short, close the PR without further review (see `CLAUDE.md`).
 2. Verify the project **specifically supports Europe** (not simply that the author is European).
 3. Check the PR includes the **URL of the European service or institution** the project supports.
 4. Check format: simple entry, alphabetical order, description starting with uppercase and ending with a period.
@@ -34,7 +34,7 @@ See `AGENTS.md` (if present) for detailed criteria, edge cases, and prohibited t
 
 ## Adding entries as maintainer
 
-1. Add the simple entry in the correct section, in alphabetical order.
+1. Apply the same minimum as for a new entry in a PR, counting back 12 months from the day you add it. Add the simple entry in the correct section, in alphabetical order.
 2. Run the badge pipeline (if the repo has the scripts):
    ```bash
    bash scripts/gather-metadata.sh
@@ -70,7 +70,7 @@ If the repo doesn't have a `DELETED.md` yet, create it with the sections above t
 ## Periodic maintenance
 
 - **Weekly:** a check shared by every list goes through all the README links each Monday from Spain (many official sites do not answer GitHub's runners) and keeps one open "Dead links" issue with the ones that still fail on a second pass five minutes later. Fix those links. A dead link alone does not show that the project is broken. If a link cannot be fixed, review its entry against "Staying in" in `CLAUDE.md`. If it must go, it joins a removal proposal, which Sergio approves before it moves to `DELETED.md`. The issue closes itself on the next clean run.
-- **Quarterly:** List archived entries and those with no commit on the default branch in the last 12 months. Apply "Staying in" in `CLAUDE.md`. Remove archived, missing, broken or superseded entries and those serving retired systems. Keep other inactive entries only in these two cases.
+- **Quarterly:** List archived entries and those with no commit on the default branch in the last 12 months. Apply "Staying in" in `CLAUDE.md`. Remove archived, read-only, missing, broken or superseded entries and those serving retired systems. Keep other inactive entries only in these two cases.
   - An official body publishes the software and it still serves a live system.
   - The project is widely used (roughly 100 or more stars, or real downloads or dependents on its package registry), you have verified that it works today and no maintained entry in the list does the same job.
 

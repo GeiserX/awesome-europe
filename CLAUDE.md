@@ -99,7 +99,7 @@ Each entry includes (in this order):
 
 ## Minimum to get in: direct rejection
 
-The list collects software with a track record. Close the PR without further review if **any** of the following applies on the day it opens.
+The list collects software with a track record. Close a PR proposing a new entry without further review if **any** of the following applies on the day it opens.
 
 - It has **fewer than 5 stars**.
 - It is **less than 3 months old**. Count from the first commit; if the author moved it from another repository, count from the original.
