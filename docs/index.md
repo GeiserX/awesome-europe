@@ -18,7 +18,7 @@ hide:
 
 ---
 
-**Awesome Europe** is a curated list of open source software built for Europe: its institutions, regulations, standards and cross-border infrastructure. Over 500 projects in 27 categories, each tagged with the EU regulation, institution or standard it supports, for developers who have to send a Peppol invoice, accept an eIDAS signature, validate a VAT number or pull Eurostat data. [Browse the list](list.md) or [suggest a project](contributing.md).
+**Awesome Europe** is a curated list of open source software built for Europe: its institutions, regulations, standards and cross-border infrastructure. Over 900 projects in 27 categories, each tagged with the EU regulation, institution or standard it supports, for developers who have to send a Peppol invoice, accept an eIDAS signature, validate a VAT number or pull Eurostat data. [Browse the list](list.md) or [suggest a project](contributing.md).
 
 <div class="grid cards" markdown>
 
