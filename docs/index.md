@@ -109,7 +109,12 @@ Each category opens with one line naming what it covers. Electronic Invoicing, f
 
 ## How entries are chosen and checked
 
-- A project must be open source with a public repository, fully usable for free (an open-core free tier does not count), and still do its job. An archived project is removed; a project that is not archived is removed only when it is shown not to work.
+- A project must be open source with a public repository, fully usable for free (an open-core free tier does not count), and still do its job.
+- Every new entry needs a commit on the default branch in the last 12 months, including projects from official bodies. Each quarter we review archived entries and those with no commit on that branch in the last 12 months.
+- We remove archived, read-only or missing repositories, projects that no longer work, those that serve retired systems and those superseded by a maintained entry in the list. If a repository changes its name, we update the link.
+- We remove inactive entries unless one of two exceptions applies. When in doubt, we remove the entry.
+    - An official body publishes the software and it still serves a live system.
+    - The project is widely used (roughly 100 or more stars, or real downloads or dependents on its package registry), we have verified that it works today and no maintained entry in the list does the same job.
 - Every pull request runs [awesome-lint-extra](https://github.com/GeiserX/awesome-lint-extra), which checks the entry format, the four required badges, alphabetical order and the Contents list, and a link checker over every URL.
 - Badges come from a metadata script, not from hand edits, and are refreshed periodically.
 - A removed project is never just deleted. It moves to [DELETED.md](https://github.com/GeiserX/awesome-europe/blob/main/DELETED.md) with the reason (archived, deprecated, out of scope), so it is not proposed again.
