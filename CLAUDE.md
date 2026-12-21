@@ -108,10 +108,10 @@ The list collects software with a track record. Close the PR without further rev
 
 Software published by an official body (an EU institution, a national or regional government, a public agency) is exempt only from the 5 stars and 3 months of history. It still needs a commit on the default branch in the last 12 months.
 
+For activity, check the default branch history for a commit dated between 12 months before the PR opened and the opening time, inclusive. Use the committer date. If the tip falls outside that window, check earlier commits before rejecting the submission. For a direct addition, count back from the time of addition.
+
 ```bash
 gh api repos/<owner>/<repo> --jq '{stars: .stargazers_count, created: .created_at}'
-# Date of the latest commit on the default branch.
-gh api "repos/<owner>/<repo>/commits?per_page=1" --jq '.[0].commit.committer.date'
 # Date of the first commit: the last page of commits, one per page.
 # Both calls read the same SHA, so a new commit cannot shift the last page.
 # Stops with an error if a call fails, if there are more pages but no link to the last one, or if no date comes back,
