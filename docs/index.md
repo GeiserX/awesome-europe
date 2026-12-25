@@ -1,4 +1,6 @@
 ---
+title: "Open source software for Europe and EU regulations"
+description: "Curated directory of 900+ open source projects for EU and EEA regulations, standards and infrastructure: Peppol, eIDAS, GDPR, VIES, Eurostat and more."
 hide:
   - navigation
 ---
