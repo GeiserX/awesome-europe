@@ -1,3 +1,8 @@
+---
+title: "Hosting discounts and tools for European open source"
+description: "VPS and managed cloud hosting links and promo codes for self-hosting European open source tools, including Hostinger VPS, Webdock, Railway and Cloudways."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with the projects on Awesome Europe, from a European server for self-hosting them to a managed platform with no server to look after.

@@ -1,5 +1,6 @@
 ---
-title: The list
+title: "Full list of European open source projects by category"
+description: "Browse and search all 27 categories of European open source projects with star, commit, language, license and EU regulation badges on one page."
 ---
 
 # The list { .ae-visually-hidden }
