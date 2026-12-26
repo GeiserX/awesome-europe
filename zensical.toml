@@ -9,6 +9,7 @@ repo_url = "https://github.com/GeiserX/awesome-europe"
 repo_name = "GeiserX/awesome-europe"
 strict = true
 extra_css = ["stylesheets/theme.css"]
+extra_javascript = ["javascripts/outbound-telemetry.js"]
 exclude_docs = """
 [A-Z]*.md
 design/
